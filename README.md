@@ -17,3 +17,4 @@ Developed as part of the "Development of Internet-based systems" course in 2023,
 11. AJAX Interactions: Task addition and deletion are performed seamlessly using AJAX, enhancing the user experience without page refreshes.
 12. Demo Users: The project includes predefined demo users with sample data to demonstrate the application's functionality during testing and evaluation.
 13. Exportable Database: The MySQL database is provided in the project repository, enabling easy setup and testing for interested collaborators.
+# MyTaskify-project
